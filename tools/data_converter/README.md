@@ -1,7 +1,7 @@
 # About
 This folder contains a suite of tools that builds upon [tensorflow/datasets](https://www.tensorflow.org/datasets)
 that can be used to easily convert raw data into the TFRecord format on GCS.
-This is helpful because data must be stored in [TFRecords](https://www.tensorflow.org/tutorials/load_data/tf_records)
+This is helpful because data must be stored in [TFRecords](https://www.tensorflow.org/tutorials/load_data/tfrecord)
 on [GCS](https://cloud.google.com/storage/) to run with TPU models.
 
 # High-Level Overview
